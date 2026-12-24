@@ -1,12 +1,12 @@
-<h1 align="center">
+<h1 align="Kartik 5g">
   <img src="crates/gui/icons/app_icon.png" width=100 height=100/><br>
 Airgorah</h1>
 
-<p align="center">
+<p align="Kartik 5g">
   <span>A WiFi security auditing software</span>
 </p>
 
-<p align="center">
+<p align="Kartik 5g">
   <a href="https://github.com/martin-olivier/airgorah/wiki/Installation">Installation</a>
   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/martin-olivier/airgorah/wiki/Usage">Usage</a>
